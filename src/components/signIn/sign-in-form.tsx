@@ -136,11 +136,12 @@ export default function SignInForm() {
   }
 
   return (
-    <div className="grid min-h-[calc(100dvh-4.25rem)] w-full flex-1 lg:min-h-[calc(100dvh-4.75rem)] lg:grid-cols-2">
-      <section
-        aria-label="NextRail"
-        className="relative flex min-h-[320px] flex-col justify-between overflow-hidden bg-brand-dark px-6 py-6 sm:px-10 sm:py-8 lg:px-12 lg:py-12"
-      >
+    <div className="flex w-full flex-1 justify-center bg-slate-50 px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+      <div className="mx-auto grid w-full max-w-[1200px] overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm lg:min-h-[calc(100dvh_-_10.75rem)] lg:grid-cols-2">
+        <section
+          aria-label="NextRail"
+          className="relative flex min-h-[320px] min-w-0 flex-col justify-between overflow-hidden bg-brand-dark px-6 py-6 sm:px-10 sm:py-8 lg:px-12 lg:py-12"
+        >
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-cover bg-center"
@@ -182,7 +183,7 @@ export default function SignInForm() {
         </div>
       </section>
 
-      <section className="flex items-center justify-center bg-slate-50 px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-16">
+        <section className="flex min-w-0 items-center justify-center bg-slate-50 px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-16">
         <div className="w-full max-w-[420px]">
           <Logo markId="nextrail-signin-logo" />
 
@@ -291,7 +292,8 @@ export default function SignInForm() {
             </Link>
           </p>
         </div>
-      </section>
+        </section>
+      </div>
     </div>
   );
 }
